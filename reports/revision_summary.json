@@ -1,0 +1,406 @@
+{
+  "vintage": {
+    "series_id": "GDPC1",
+    "label": "vintage_2020-01-30",
+    "source_path": "E:\\RevisionRadar\\data\\raw\\GDPC1_2.xlsx",
+    "vintage_date": "2020-01-30",
+    "title": "Real Gross Domestic Product",
+    "units": "Billions of Chained 2012 Dollars",
+    "frequency": "Quarterly",
+    "seasonal_adjustment": "Seasonally Adjusted Annual Rate",
+    "row_count": 292,
+    "start_date": "1947-01-01",
+    "end_date": "2019-10-01"
+  },
+  "latest": {
+    "series_id": "GDPC1",
+    "label": "latest (GDPC1)",
+    "source_path": "E:\\RevisionRadar\\data\\raw\\GDPC1.csv",
+    "vintage_date": null,
+    "title": null,
+    "units": null,
+    "frequency": null,
+    "seasonal_adjustment": null,
+    "row_count": 319,
+    "start_date": "1947-01-01",
+    "end_date": "2026-07-01"
+  },
+  "coverage": {
+    "total_aligned_observations": 319,
+    "matched_count": 292,
+    "matched_start": "1947-01-01",
+    "matched_end": "2019-10-01",
+    "latest_only_count": 27,
+    "latest_only_start": "2020-01-01",
+    "latest_only_end": "2026-07-01",
+    "vintage_only_count": 0,
+    "vintage_only_start": null,
+    "vintage_only_end": null
+  },
+  "rebasing": {
+    "rebasing_likely": true,
+    "median_level_ratio": 1.0737084251499565,
+    "mean_level_ratio": 1.074541467702992,
+    "min_level_ratio": 1.0710271204572606,
+    "max_level_ratio": 1.0918679711361745,
+    "level_ratio_cv": 0.00257248950515849,
+    "estimated_rebasing_shift_pct": 7.370842514995646
+  },
+  "level_metrics": {
+    "raw_mean_diff": 655.0217020547943,
+    "raw_max_abs_diff": 1765.6810000000005,
+    "raw_mean_pct_diff": 7.4541467702992,
+    "rebased_mae_pct": 0.10615557415414634,
+    "rebased_max_abs_pct": 1.6912921199889075
+  },
+  "growth_metrics": {
+    "qoq": {
+      "count": 291,
+      "mean_revision_pp": 0.00583918485680863,
+      "median_revision_pp": 4.087286735732221e-05,
+      "mae_pp": 0.019701948427161546,
+      "rmse_pp": 0.06119715033716231,
+      "std_pp": 0.06102287820585741,
+      "max_abs_revision_pp": 0.6482232292643886,
+      "correlation": 0.9978728049969122,
+      "sign_flips": 0,
+      "threshold_counts": {
+        "gt_0_1pp": 17,
+        "gt_0_25pp": 4,
+        "gt_0_5pp": 1
+      },
+      "largest_upward": {
+        "observation_date": "2019-07-01",
+        "vintage_value": 0.5217786273266745,
+        "latest_value": 1.170001856591063,
+        "revision_pp": 0.6482232292643886
+      },
+      "largest_downward": {
+        "observation_date": "2018-04-01",
+        "vintage_value": 0.8671157258165474,
+        "latest_value": 0.5308251410129694,
+        "revision_pp": -0.336290584803578
+      }
+    },
+    "qoq_saar": {
+      "count": 291,
+      "mean_revision_pp": 0.023830355190193626,
+      "median_revision_pp": 0.00016052040154868052,
+      "mae_pp": 0.08027369489353267,
+      "rmse_pp": 0.2499838647272536,
+      "std_pp": 0.24927410212721562,
+      "max_abs_revision_pp": 2.6592776272889918,
+      "correlation": 0.9978845643195043,
+      "sign_flips": 0,
+      "threshold_counts": {
+        "gt_0_1pp": 55,
+        "gt_0_5pp": 13,
+        "gt_1_0pp": 4
+      },
+      "largest_upward": {
+        "observation_date": "2019-07-01",
+        "vintage_value": 2.103506581889736,
+        "latest_value": 4.762784209178728,
+        "revision_pp": 2.6592776272889918
+      },
+      "largest_downward": {
+        "observation_date": "2018-04-01",
+        "vintage_value": 3.5138376396687043,
+        "latest_value": 2.1402669926408935,
+        "revision_pp": -1.3735706470278108
+      }
+    },
+    "yoy": {
+      "count": 288,
+      "mean_revision_pp": 0.016394960779293574,
+      "median_revision_pp": 2.766537724463447e-05,
+      "mae_pp": 0.03967444929348043,
+      "rmse_pp": 0.11478775208509517,
+      "std_pp": 0.11380864169715221,
+      "max_abs_revision_pp": 1.0294303944892613,
+      "correlation": 0.9990154079768422,
+      "sign_flips": 0,
+      "threshold_counts": {
+        "gt_0_1pp": 35,
+        "gt_0_5pp": 3,
+        "gt_1_0pp": 1
+      },
+      "largest_upward": {
+        "observation_date": "2019-10-01",
+        "vintage_value": 2.32234612970883,
+        "latest_value": 3.3517765241980912,
+        "revision_pp": 1.0294303944892613
+      },
+      "largest_downward": {
+        "observation_date": "2019-01-01",
+        "vintage_value": 2.6522413673225165,
+        "latest_value": 1.9335587266003706,
+        "revision_pp": -0.7186826407221458
+      }
+    }
+  },
+  "decade_breakdown": [
+    {
+      "decade": "1940s",
+      "matched_quarters": 12,
+      "mean_level_ratio": 1.0736880180335997,
+      "rebased_level_mae_pct": 0.004891802003106904,
+      "qoq_saar_count": 11,
+      "qoq_saar_mean_bias_pp": 0.006366876090393234,
+      "qoq_saar_mae_pp": 0.006366876090393234,
+      "qoq_saar_max_abs_pp": 0.007455745930107227
+    },
+    {
+      "decade": "1950s",
+      "matched_quarters": 40,
+      "mean_level_ratio": 1.0737705140715452,
+      "rebased_level_mae_pct": 0.00601295227389026,
+      "qoq_saar_count": 40,
+      "qoq_saar_mean_bias_pp": -0.0008927431253902163,
+      "qoq_saar_mae_pp": 0.0025789373267905867,
+      "qoq_saar_max_abs_pp": 0.012773809815413983
+    },
+    {
+      "decade": "1960s",
+      "matched_quarters": 40,
+      "mean_level_ratio": 1.0737706627730503,
+      "rebased_level_mae_pct": 0.0058347364770344745,
+      "qoq_saar_count": 40,
+      "qoq_saar_mean_bias_pp": 0.0006359833762042966,
+      "qoq_saar_mae_pp": 0.0016968625432062679,
+      "qoq_saar_max_abs_pp": 0.00568532245055664
+    },
+    {
+      "decade": "1970s",
+      "matched_quarters": 40,
+      "mean_level_ratio": 1.073709169123789,
+      "rebased_level_mae_pct": 0.0012938037933604707,
+      "qoq_saar_count": 40,
+      "qoq_saar_mean_bias_pp": -0.0005149568147911233,
+      "qoq_saar_mae_pp": 0.002305477110397014,
+      "qoq_saar_max_abs_pp": 0.01964573251806989
+    },
+    {
+      "decade": "1980s",
+      "matched_quarters": 40,
+      "mean_level_ratio": 1.073677827248559,
+      "rebased_level_mae_pct": 0.0028497402721949783,
+      "qoq_saar_count": 40,
+      "qoq_saar_mean_bias_pp": -0.0006043195322524397,
+      "qoq_saar_mae_pp": 0.0008586671937300006,
+      "qoq_saar_max_abs_pp": 0.013605038221364829
+    },
+    {
+      "decade": "1990s",
+      "matched_quarters": 40,
+      "mean_level_ratio": 1.073670289865414,
+      "rebased_level_mae_pct": 0.009849799971090867,
+      "qoq_saar_count": 40,
+      "qoq_saar_mean_bias_pp": 0.0014350536745075249,
+      "qoq_saar_mae_pp": 0.018527055143570392,
+      "qoq_saar_max_abs_pp": 0.26869923506989135
+    },
+    {
+      "decade": "2000s",
+      "matched_quarters": 40,
+      "mean_level_ratio": 1.0730100776151414,
+      "rebased_level_mae_pct": 0.12088872074423329,
+      "qoq_saar_count": 40,
+      "qoq_saar_mean_bias_pp": 0.007940158298865584,
+      "qoq_saar_mae_pp": 0.12361444579536333,
+      "qoq_saar_max_abs_pp": 0.5828977294286775
+    },
+    {
+      "decade": "2010s",
+      "matched_quarters": 40,
+      "mean_level_ratio": 1.0804377681242623,
+      "rebased_level_mae_pct": 0.6267383971925317,
+      "qoq_saar_count": 40,
+      "qoq_saar_mean_bias_pp": 0.16361576720665683,
+      "qoq_saar_mae_pp": 0.4326587943125343,
+      "qoq_saar_max_abs_pp": 2.6592776272889918
+    }
+  ],
+  "top_revisions": [
+    {
+      "observation_date": "2019-07-01",
+      "vintage_level": 19121.112,
+      "latest_level": 20843.322,
+      "level_ratio": 1.0900685064759832,
+      "rebased_level_pct_diff": 1.523698700952436,
+      "vintage_qoq_saar_pct": 2.103506581889736,
+      "latest_qoq_saar_pct": 4.762784209178728,
+      "qoq_saar_revision_pp": 2.6592776272889918,
+      "qoq_saar_revision_bps": 265.92776272889915,
+      "yoy_revision_pp": 0.7238820833046722
+    },
+    {
+      "observation_date": "2018-04-01",
+      "vintage_level": 18598.135,
+      "latest_level": 20150.476,
+      "level_ratio": 1.0834675627421781,
+      "rebased_level_pct_diff": 0.9089187868539517,
+      "vintage_qoq_saar_pct": 3.5138376396687043,
+      "latest_qoq_saar_pct": 2.1402669926408935,
+      "qoq_saar_revision_pp": -1.3735706470278108,
+      "qoq_saar_revision_bps": -137.3570647027811,
+      "yoy_revision_pp": 0.09666850714731279
+    },
+    {
+      "observation_date": "2019-04-01",
+      "vintage_level": 19021.86,
+      "latest_level": 20602.275,
+      "level_ratio": 1.08308414634531,
+      "rebased_level_pct_diff": 0.8732092415167703,
+      "vintage_qoq_saar_pct": 2.013818609894158,
+      "latest_qoq_saar_pct": 3.3826649590035895,
+      "qoq_saar_revision_pp": 1.3688463491094316,
+      "qoq_saar_revision_bps": 136.88463491094316,
+      "yoy_revision_pp": -0.03619414758704309
+    },
+    {
+      "observation_date": "2017-10-01",
+      "vintage_level": 18322.464,
+      "latest_level": 19882.352,
+      "level_ratio": 1.0851352743823102,
+      "rebased_level_pct_diff": 1.0642413680192364,
+      "vintage_qoq_saar_pct": 3.5456379291381346,
+      "latest_qoq_saar_pct": 4.584974811729059,
+      "qoq_saar_revision_pp": 1.0393368825909244,
+      "qoq_saar_revision_bps": 103.93368825909243,
+      "yoy_revision_pp": 0.19888685988358468
+    },
+    {
+      "observation_date": "2018-01-01",
+      "vintage_level": 18438.254,
+      "latest_level": 20044.077,
+      "level_ratio": 1.087091923128947,
+      "rebased_level_pct_diff": 1.2464741512223432,
+      "vintage_qoq_saar_pct": 2.5518892049815722,
+      "latest_qoq_saar_pct": 3.293553047698339,
+      "qoq_saar_revision_pp": 0.7416638427167666,
+      "qoq_saar_revision_bps": 74.16638427167666,
+      "yoy_revision_pp": 0.46693743865868775
+    },
+    {
+      "observation_date": "2016-07-01",
+      "vintage_level": 17735.074,
+      "latest_level": 19197.938,
+      "level_ratio": 1.082484234348275,
+      "rebased_level_pct_diff": 0.8173363450224125,
+      "vintage_qoq_saar_pct": 2.1868733208587843,
+      "latest_qoq_saar_pct": 2.8678981414693494,
+      "qoq_saar_revision_pp": 0.6810248206105651,
+      "qoq_saar_revision_bps": 68.10248206105652,
+      "yoy_revision_pp": 0.24904994601835373
+    },
+    {
+      "observation_date": "2019-10-01",
+      "vintage_level": 19219.767,
+      "latest_level": 20985.448,
+      "level_ratio": 1.0918679711361745,
+      "rebased_level_pct_diff": 1.6912921199889075,
+      "vintage_qoq_saar_pct": 2.079819257272719,
+      "latest_qoq_saar_pct": 2.755535957854649,
+      "qoq_saar_revision_pp": 0.6757167005819298,
+      "qoq_saar_revision_bps": 67.57167005819298,
+      "yoy_revision_pp": 1.0294303944892613
+    },
+    {
+      "observation_date": "2015-10-01",
+      "vintage_level": 17468.902,
+      "latest_level": 18892.206,
+      "level_ratio": 1.0814764431101622,
+      "rebased_level_pct_diff": 0.7234755524174075,
+      "vintage_qoq_saar_pct": 0.13016548202628986,
+      "latest_qoq_saar_pct": 0.7399609712167354,
+      "qoq_saar_revision_pp": 0.6097954891904456,
+      "qoq_saar_revision_bps": 60.97954891904456,
+      "yoy_revision_pp": 0.21900803333358976
+    },
+    {
+      "observation_date": "2016-04-01",
+      "vintage_level": 17639.417,
+      "latest_level": 19062.709,
+      "level_ratio": 1.0806881542626945,
+      "rebased_level_pct_diff": 0.6500581488650736,
+      "vintage_qoq_saar_pct": 1.8947017340403383,
+      "latest_qoq_saar_pct": 1.2906967702374539,
+      "qoq_saar_revision_pp": -0.6040049638028844,
+      "qoq_saar_revision_bps": -60.40049638028844,
+      "yoy_revision_pp": 0.15030905897421842
+    },
+    {
+      "observation_date": "2008-01-01",
+      "vintage_level": 15671.383,
+      "latest_level": 16843.003,
+      "level_ratio": 1.0747617488513936,
+      "rebased_level_pct_diff": 0.09810146560880195,
+      "vintage_qoq_saar_pct": -2.2790584029767746,
+      "latest_qoq_saar_pct": -1.6961606735480972,
+      "qoq_saar_revision_pp": 0.5828977294286775,
+      "qoq_saar_revision_bps": 58.28977294286774,
+      "yoy_revision_pp": 0.24323457927528658
+    },
+    {
+      "observation_date": "2013-04-01",
+      "vintage_level": 16403.18,
+      "latest_level": 17709.671,
+      "level_ratio": 1.0796486413000406,
+      "rebased_level_pct_diff": 0.5532429485457735,
+      "vintage_qoq_saar_pct": 0.4945002513272012,
+      "latest_qoq_saar_pct": 1.0748507650766292,
+      "qoq_saar_revision_pp": 0.580350513749428,
+      "qoq_saar_revision_bps": 58.0350513749428,
+      "yoy_revision_pp": 0.25828356497217264
+    },
+    {
+      "observation_date": "2019-01-01",
+      "vintage_level": 18927.281,
+      "latest_level": 20431.641,
+      "level_ratio": 1.0794810411490166,
+      "rebased_level_pct_diff": 0.5376334825959672,
+      "vintage_qoq_saar_pct": 3.0961395462358654,
+      "latest_qoq_saar_pct": 2.520756202743435,
+      "qoq_saar_revision_pp": -0.5753833434924305,
+      "qoq_saar_revision_bps": -57.538334349243044,
+      "yoy_revision_pp": -0.7186826407221458
+    },
+    {
+      "observation_date": "2018-10-01",
+      "vintage_level": 18783.548,
+      "latest_level": 20304.874,
+      "level_ratio": 1.0809924727745792,
+      "rebased_level_pct_diff": 0.6784009004684233,
+      "vintage_qoq_saar_pct": 1.0897561903360886,
+      "latest_qoq_saar_pct": 0.5677817986818878,
+      "qoq_saar_revision_pp": -0.5219743916542008,
+      "qoq_saar_revision_bps": -52.19743916542008,
+      "yoy_revision_pp": -0.39138484648744143
+    },
+    {
+      "observation_date": "2015-04-01",
+      "vintage_level": 17405.669,
+      "latest_level": 18782.243,
+      "level_ratio": 1.079087681145723,
+      "rebased_level_pct_diff": 0.5009978379386659,
+      "vintage_qoq_saar_pct": 2.9985785779977014,
+      "latest_qoq_saar_pct": 2.5007353109643082,
+      "qoq_saar_revision_pp": -0.4978432670333932,
+      "qoq_saar_revision_bps": -49.78432670333932,
+      "yoy_revision_pp": -0.070939378373569
+    },
+    {
+      "observation_date": "2015-01-01",
+      "vintage_level": 17277.58,
+      "latest_level": 18666.621,
+      "level_ratio": 1.0803955762323194,
+      "rebased_level_pct_diff": 0.6228088488202888,
+      "vintage_qoq_saar_pct": 3.176430505908545,
+      "latest_qoq_saar_pct": 3.650885031119766,
+      "qoq_saar_revision_pp": 0.4744545252112209,
+      "qoq_saar_revision_bps": 47.44545252112209,
+      "yoy_revision_pp": -0.008905350085086639
+    }
+  ]
+}
